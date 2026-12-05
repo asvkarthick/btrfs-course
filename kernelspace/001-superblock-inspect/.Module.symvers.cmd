@@ -1,0 +1,1 @@
+savedcmd_Module.symvers :=  /home/karacademy/workspace/LinuxKernel/linux/scripts/mod/modpost -M          -o Module.symvers -T modules.order -i /home/karacademy/workspace/LinuxKernel/linux/Module.symvers -e 

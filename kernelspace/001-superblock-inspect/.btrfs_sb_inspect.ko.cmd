@@ -1,0 +1,1 @@
+savedcmd_btrfs_sb_inspect.ko := ld -r -m elf_x86_64 -z noexecstack --no-warn-rwx-segments --build-id=sha1  -T /home/karacademy/workspace/LinuxKernel/linux/scripts/module.lds -o btrfs_sb_inspect.ko btrfs_sb_inspect.o btrfs_sb_inspect.mod.o .module-common.o
