@@ -35,8 +35,7 @@ mount -o compress=zstd:3 "$LOOP1" "$MNT"
 echo "=== 4. Writing Highly Compressible Log Data (50MB) ==="
 python3 -c '
 with open("'"$MNT"'/application.log", "w") as f:
-    line = "2026-12-08T01:30:00Z INFO [worker-04] Transaction committed successfully.
-"
+    line = "2026-12-08T01:30:00Z INFO [worker-04] Transaction committed successfully."
     f.write(line * 650000)
 '
 sync
