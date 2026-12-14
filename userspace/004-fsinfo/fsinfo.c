@@ -1,6 +1,4 @@
-// SPDX-License-Identifier: MIT
 /*
- * Week 1 - fsinfo.c
  * Ask a mounted btrfs about itself using only system calls:
  *   statfs()                 -> generic VFS view (f_type, block counts)
  *   BTRFS_IOC_FS_INFO        -> fsid, number of devices, node/sector size, csum type
@@ -8,7 +6,11 @@
  *   BTRFS_IOC_SPACE_INFO     -> allocation per block-group type/profile
  *                               (what "btrfs filesystem df" prints)
  *
- * Build:  make fsinfo
+ * Build:  gcc fsinfo.c -o fsinfo
+ *         truncate -s 256M /tmp/btrfs_disk.img
+ *         mkfs.btrfs /tmp/btrfs_disk.img
+ *         mkdir -p /mnt/btrfs
+ *         mount -t btrfs /tmp/btrfs_disk.img /mnt/btrfs
  * Run:    ./fsinfo /mnt/btrfs          (no root needed except DEV_INFO paths)
  */
 #include <errno.h>
